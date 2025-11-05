@@ -1,8 +1,7 @@
 body{
     font-family:Verdana, 'Geneva', Tahoma, sans-serif
     #00416A;  /* fallback for old browsers */
-    background: #EEAECA;
-    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(153, 186, 231, 1) 100%, rgba(148, 187, 233, 1) 100%);
+    background-color: antiquewhite;
     margin: 0px;
     padding: 0px;
     /* justify-self: center; */
@@ -114,4 +113,25 @@ footer{
     margin: 10px;
     margin-left: 180px;
     color: #000;
+}
+.opacity{
+    opacity: 0.7;
+}
+h5{
+    color: #000;
+    font-weight: bold;
+}
+.para{
+    color: #000;
+    font-weight: bold;
+}
+.im{
+    height: 500px;
+    width: 500px;
+    border: 20px double black;
+    border-radius: 100%;
+    margin-left: 425px;
+}
+.owner{
+    text-align: center;
 }

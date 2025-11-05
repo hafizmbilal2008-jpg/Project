@@ -13,7 +13,7 @@
 </head>
 <body>
     <div class="header mt-3 pt-3 pb-3">
-    <h1 class="lead fw-bold fs-1 ">U L F A T - S T O R E </h1>
+    <h1 class="lead fw-bold fs-1 ">S O F T - C O U T U R E</h1>
     <p class="lead1"><span class="text-warning fs-bold ">Quality, Assurance & Support</span></p>
 </div>
 <div class="navbar navbar-expand-sm">
@@ -24,12 +24,102 @@
     <div class="collapse navbar-collapse" id="#list">
         <ul class="navbar-nav mx-auto">
             <li class="nav-item"><a class="nav-link fw-bold text-warning" href="index.html">HOME</a></li>
-            <li class="nav-item"><a class="nav-link fw-bold text-warning" href="Services.html">SERVICES</a></li>
+            <li class="nav-item"><a class="nav-link fw-bold text-warning" href="Services.html">GALLERY</a></li>
                         <li class="nav-item"><a class="nav-link fw-bold text-warning" href="Contact.html">CONTACT</a></li>
             <li class="nav-item"><a class="nav-link fw-bold text-warning" href="About.html">ABOUT US</a></li>
         </ul>
     </div>
 </div>
+<form>
+<!-- Personal Information Section -->
+<fieldset>
+<legend>Personal Information</legend>
+<label for="fullname">Full Name</label>
+<input type="text" id="fullname" name="fullname" required>
+</br></br>
+
+
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" required>
+</br></br>
+
+
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{4}-[0-9]{7}" placeholder= "1234-1234567" required>
+</br></br>
+
+
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob" name="dob" required>
+</br></br>
+
+
+<label>Gender</label>
+<input type="radio" name="gender" value="male" required> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other
+</fieldset>
+
+
+<!-- Account Information Section -->
+<fieldset>
+<legend>Account Information</legend>
+<label for="username">Username</label>
+<input type="text"
+id="username"
+name="username"
+pattern="[A-Za-z0-9]{4,12}"
+placeholder="4-12 letters/numbers"
+required>
+</br></br>
+
+
+<label for="password">Password</label>
+<input type="password" id="password" name="password" minlength="6" required>
+</br></br>
+
+
+<label for="confirm-password">Confirm Password</label>
+<input type="password" id="confirm-password" name="confirm-password" minlength="6" required>
+</fieldset>
+
+
+<!-- Preferences Section -->
+<fieldset>
+<legend>Preferences</legend>
+<label>Hobbies</label>
+<input type="checkbox" name="hobbies" value="reading"> Reading
+<input type="checkbox" name="hobbies" value="traveling"> Traveling
+<input type="checkbox" name="hobbies" value="sports"> Sports
+<input type="checkbox" name="hobbies" value="music"> Music
+</br></br>
+
+<label for="country">Country</label>
+<select id="country" name="country" required>
+<option value="">Select Country</option>
+<option value="pakistan">Pakistan</option>
+<option value="india">India</option>
+<option value="usa">USA</option>
+<option value="uk">UK</option>
+</select>
+</br></br>
+
+
+<label for="profile">Profile Picture Upload</label>
+<input type="file" id="profile" name="profile">
+</fieldset>
+
+
+<!-- Feedback Section -->
+<fieldset>
+<legend>Feedback</legend>
+<label for="feedback">Feedback or Message</label>
+<textarea id="feedback" name="feedback" rows="1"></textarea>
+</fieldset>
+
+
+<button type="submit">Submit</button>
+</form>
 <footer>___________________________________________________________________________________________________________________________________________________________________________________________________________ <br>
     &copy; 2004-2025 Ulfat Store – Launch, grow, and succeed online, supported by AI that puts the power in your hands..................................................... Prices are listed without VAT, All rights are reserved.</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
