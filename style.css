@@ -1,0 +1,117 @@
+body{
+    font-family:Verdana, 'Geneva', Tahoma, sans-serif
+    #00416A;  /* fallback for old browsers */
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(153, 186, 231, 1) 100%, rgba(148, 187, 233, 1) 100%);
+    margin: 0px;
+    padding: 0px;
+    /* justify-self: center; */
+}
+.header{
+    text-align: center;
+}
+footer{
+    text-align: center;
+    background-color: black;
+    padding-bottom: 10px;
+    color: white;
+    /* justify-content: baseline; */
+    align-items: end;
+    margin-top: 10px;
+}
+.lead1{
+    font-weight: bold;
+    background-color: #00416A;
+    padding: 10px;
+}
+.navbar{
+    padding: 10px;
+    background-color:#00416A;
+    /* margin-top: 10px; */
+}
+.Welcome{
+    padding-top: 0px;
+    margin-top: 0px;
+}
+.sidemenu{
+    border: 3px solid palevioletred;
+    border-radius: 10px;
+    height:auto;
+    width: 150px;
+    padding: 10px;
+    margin-left: 0px;
+    color: blue;
+}
+.btn{
+    height: 100px;
+    width: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* justify-content: center; */
+    /* align-items: center; */
+    text-align: center;
+    border: 3px solid black;
+    border-radius: 1%;
+    /* align-content: center; */
+    margin: 10px;
+    margin-left: 180px;
+}
+.container{
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: row;
+    align-items: space-between;
+    align-items: space-evenly;
+    width:auto;
+    align-content: center;
+    padding: 10px;
+    justify-content: center;
+}
+.card{
+    width: 305px;
+    border: 3px solid black;
+    margin: 20px;
+}
+.btn1{
+    width: auto;
+    height: auto;
+    border: 1px solid black;
+    border-radius: 5%;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.card-img{
+    height: 300px;
+    width: 300px;
+    justify-content: center;
+    padding: 15px;
+}
+.Price{
+    color: yellow;
+    background-color:steelblue;
+    width: 80px;
+}
+.container{
+    margin-bottom: 50px;
+    
+}
+.btn2{
+    height: 100px;
+    width: 1000px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+    text-align: center;
+    border: 3px solid black;
+    border-radius: 3%;
+    /* align-content: center; */
+    margin: 10px;
+    margin-left: 180px;
+    color: #000;
+}
